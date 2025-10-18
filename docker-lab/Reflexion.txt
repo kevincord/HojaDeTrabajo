@@ -1,0 +1,10 @@
+Reflexión final
+
+1. ¿Por qué es mejor usar variables de entorno que hardcodear credenciales?
+Porque es más seguro y profesional. Si dejo las credenciales escritas en el código, cualquiera puede verlas, especialmente si el proyecto se sube a GitHub. Con variables de entorno protejo esa información y puedo cambiarla sin modificar el código.
+
+2. ¿Qué ventaja ofrece Docker Compose frente a ejecutar contenedores por separado?
+Docker Compose facilita trabajar con varios contenedores al mismo tiempo. En lugar de estar ejecutándolos manualmente uno por uno, puedo levantarlos con un solo comando y ya vienen configurados para comunicarse entre sí.
+
+3. ¿Qué sucede si eliminas el volumen db_data?
+Se pierde toda la información guardada en la base de datos. El contenedor se puede volver a crear, pero los datos no, porque estaban almacenados en el volumen.
